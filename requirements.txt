@@ -1,0 +1,7 @@
+streamlit>=1.50,<2
+langgraph>=1,<2
+langgraph-checkpoint-sqlite>=3.2,<4
+google-genai>=1,<3
+python-dotenv>=1,<2
+pypdf>=5,<8
+requests>=2.32,<3
